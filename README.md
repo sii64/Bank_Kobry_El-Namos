@@ -2,7 +2,7 @@
 
 A console application that simulates a bank branch: an admin manages customer accounts and serves the customers waiting at the teller window, and customers can join the line, check their balance and search for transactions.
 
-**Course:** Data Structures | **Faculty:** Alexandria National University | **Language:** Java
+**Course:** Data Structures | **Language:** Java
 
 > All data structures are built from scratch. No built-in lists, stacks, queues or linked list classes are used.
 
