@@ -8,18 +8,6 @@ A console application that simulates a bank branch: an admin manages customer ac
 
 ---
 
-## Team
-
-| # | Name | Module |
-|---|------|--------|
-| 1 | _Name_ | Account List (Singly Linked List) |
-| 2 | _Name_ | Teller Line (Circular Queue) |
-| 3 | _Name_ | Undo History (Stack) |
-| 4 | _Name_ | Transaction Log (Array & Searching) |
-| 5 | _Name_ | Bank Controller & Integration |
-| 6 | _Name_ | UI Menus, Validation & Report |
-
----
 
 ## Features
 
